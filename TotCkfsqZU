@@ -1,0 +1,14 @@
+```python
+import random
+
+def generate_random_number():
+    return random.randint(1, 100)
+
+numbers = [generate_random_number() for _ in range(10)]
+
+for num in numbers:
+    if num % 2 == 0:
+        print(f"{num} is an even number")
+    else:
+        print(f"{num} is an odd number")
+```
